@@ -40,7 +40,8 @@ This dashboard analyzes Amazon India sales, profitability, order fulfillment, an
 ## 8. How to use the dashboard
 - Use the slicers/filters for **Year, Month, Category, Order Status, Payment Method, Fulfillment, Ship State, and Product** to dynamically filter KPIs and charts.
 - Click **Reset All Filters** to return to the full dataset view.
-
+## Interactive Dashboard Link
+- You can also explore the live interactive dashboard here: [View Interactive Dashboard]https://solstice-twist-ib4.julius.site?utm_source=shared_artifact&ref=32SN96BPN4YS
 ## 9. Limitations
 - August 2026 data ends on August 30 (incomplete final day).
 - Recorded sales and profit include returned and cancelled orders rather than net realized accounting revenue.
